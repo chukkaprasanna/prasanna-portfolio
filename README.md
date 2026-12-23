@@ -1,42 +1,24 @@
-# Prasanna Chukka — Portfolio Website
+# Prasanna Chukka — Personal Portfolio
 
-Personal portfolio built with **React**, **Vite**, **Tailwind CSS**, **Framer Motion**, **Lucide Icons**, and **React Icons**.
+A pure static personal portfolio built with **HTML5**, **CSS3**, and **Vanilla JavaScript** — zero frameworks, zero npm dependencies, and zero build steps.
 
-## Features
+## Project Structure
 
-- Dark obsidian / purple / electric blue glassmorphism theme with a smooth **Dark / Light toggle**
-- Animated Hero section with cycling roles, developer profile console, and **View / Download Resume** buttons
-- Responsive sticky glass navigation bar with active-section tracking and mobile slide-down menu
-- **Education** section featuring NSRIT B.Tech CSE (AI & ML) and an animated **9.11 CGPA** progress ring
-- Filterable **Skills** matrix with technology icons across Programming, Frontend, Backend, AI/ML, Databases, and Cloud
-- Alternating **Internship Timeline** (CodeCraft Agentic AI, MSME Python Full Stack, Dexterity AI)
-- Interactive **Projects Showcase** with category filters, bespoke visual previews, and an accessible **Architecture Modal**
-- **Achievements & Certifications** section (strictly grounded in verified milestones)
-- **Coding Profiles** section featuring live GitHub API stats + recent repos (with graceful fallback) and LeetCode profile link
-- **Contact** section with one-click email copy toast and a working mailto draft form
-- SEO metadata, Open Graph tags, JSON-LD `Person` schema, and custom SVG monogram favicon
-
-## Local Development
-
-```bash
-npm install
-npm run dev
+```text
+.
+├── index.html        # Semantic HTML5 structure & SEO metadata
+├── style.css         # Obsidian / purple / electric-blue glassmorphism & light/dark themes
+├── script.js         # Vanilla JS interactions, SVG icons, filters, modal & GitHub API fetch
+├── assets/
+│   └── favicon.svg   # Monogram SVG favicon
+├── .nojekyll         # Ensures GitHub Pages serves static files directly
+└── README.md
 ```
 
-## Production Build
+## Run Locally
 
-```bash
-npm run build
-npm run preview
-```
+Just open `index.html` directly in any browser — no server or build step required.
 
-## Easy Customization
+## GitHub Pages Deployment
 
-All content, links, dates, certifications, and editable project GitHub URL placeholders live in one file:
-
-- [`src/data/portfolioData.js`](src/data/portfolioData.js)
-
-Search for `EDITABLE` comments inside that file to:
-1. Add verified GitHub URLs for **Smart Refrigerator** and **College Event Management (AWS)**
-2. Fill in exact internship dates or degree graduation years
-3. Add credential verification URLs for certifications or new awards
+Push directly to the `main` branch and set **Settings → Pages → Source** to **Deploy from a branch (`main` / `(root)`)**.

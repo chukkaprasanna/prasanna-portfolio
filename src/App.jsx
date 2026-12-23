@@ -15,8 +15,12 @@ import Footer from './components/Footer';
 export default function App() {
   const [theme, setTheme] = useState(() => {
     if (typeof window === 'undefined') return 'dark';
-    const saved = window.localStorage.getItem('prasanna-theme');
-    return saved === 'light' || saved === 'dark' ? saved : 'dark';
+    try {
+      const saved = window.localStorage.getItem('prasanna-theme');
+      return saved === 'light' || saved === 'dark' ? saved : 'dark';
+    } catch {
+      return 'dark';
+    }
   });
 
   const [toast, setToast] = useState(null);
@@ -35,7 +39,11 @@ export default function App() {
     } else {
       root.classList.remove('dark');
     }
-    window.localStorage.setItem('prasanna-theme', theme);
+    try {
+      window.localStorage.setItem('prasanna-theme', theme);
+    } catch {
+      // Ignore storage access errors in restricted browser contexts
+    }
   }, [theme]);
 
   const toggleTheme = () => {
